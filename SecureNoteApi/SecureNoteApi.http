@@ -1,0 +1,6 @@
+@SecureNoteApi_HostAddress = http://localhost:5251
+
+GET {{SecureNoteApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

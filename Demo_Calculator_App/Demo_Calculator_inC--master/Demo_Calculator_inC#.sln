@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Demo_Calculator_inC#", "Demo_Calculator_inC#.csproj", "{EE9E6591-3556-4B73-8C00-6EA1829757F6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MathsLibraryAgain.MsTest", "..\MathsLibraryAgain.MsTest\MathsLibraryAgain.MsTest.csproj", "{450EC329-B032-4B58-8BDA-E04952FB2820}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EE9E6591-3556-4B73-8C00-6EA1829757F6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE9E6591-3556-4B73-8C00-6EA1829757F6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE9E6591-3556-4B73-8C00-6EA1829757F6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE9E6591-3556-4B73-8C00-6EA1829757F6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{450EC329-B032-4B58-8BDA-E04952FB2820}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{450EC329-B032-4B58-8BDA-E04952FB2820}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{450EC329-B032-4B58-8BDA-E04952FB2820}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{450EC329-B032-4B58-8BDA-E04952FB2820}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3FEF0536-B30D-486D-A68F-05A0C1D8ECF5}
+	EndGlobalSection
+EndGlobal
